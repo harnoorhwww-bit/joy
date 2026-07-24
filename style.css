@@ -1,0 +1,190 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#090909;
+color:#fff;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#111;
+position:sticky;
+top:0;
+z-index:999;
+box-shadow:0 0 15px red;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#ff3131;
+text-shadow:0 0 15px red;
+}
+
+nav a{
+text-decoration:none;
+color:#fff;
+margin-left:25px;
+transition:.3s;
+font-weight:500;
+}
+
+nav a:hover{
+color:#ff3131;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.8));
+}
+
+.hero h1{
+font-size:60px;
+color:#ff3131;
+text-shadow:0 0 25px red;
+}
+
+.hero p{
+margin-top:20px;
+font-size:20px;
+color:#ddd;
+}
+
+.btn{
+margin-top:30px;
+display:inline-block;
+padding:15px 35px;
+background:#ff3131;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:.3s;
+box-shadow:0 0 20px red;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+.accounts{
+padding:70px 8%;
+}
+
+.accounts h2{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#ff3131;
+}
+
+.accounts{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:#161616;
+padding:20px;
+border-radius:15px;
+text-align:center;
+transition:.4s;
+box-shadow:0 0 12px rgba(255,0,0,.5);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px red;
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:12px;
+}
+
+.card h3{
+margin-top:15px;
+font-size:24px;
+}
+
+.price{
+font-size:30px;
+font-weight:bold;
+color:#00ff66;
+margin:15px 0;
+}
+
+.card ul{
+list-style:none;
+margin-bottom:20px;
+}
+
+.card ul li{
+padding:8px;
+color:#ddd;
+}
+
+.card button{
+padding:12px 30px;
+border:none;
+background:#ff3131;
+color:white;
+font-size:17px;
+border-radius:30px;
+cursor:pointer;
+transition:.3s;
+}
+
+.card button:hover{
+background:white;
+color:red;
+}
+
+footer{
+margin-top:80px;
+padding:40px;
+text-align:center;
+background:#111;
+}
+
+footer h3{
+color:#ff3131;
+margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:17px;
+}
+
+}
