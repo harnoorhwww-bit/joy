@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JOY FF ID DELAR</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+🎮 JOY FF ID DELAR
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Accounts</a>
+<a href="#">Prices</a>
+<a href="#">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>PREMIUM FREE FIRE IDS</h1>
+
+<p>Trusted Demo Store • Best Collection • Premium Gaming Accounts</p>
+
+<a href="#accounts" class="btn">View Accounts</a>
+
+</section>
+
+<section id="accounts" class="accounts">
+
+<h2>Available IDs</h2>
+
+<div class="card">
+
+<img src="images/account1.jpg" alt="Account 1">
+
+<h3>Premium FF ID #1</h3>
+
+<p class="price">₹5,000</p>
+
+<ul>
+
+<li>Level 74</li>
+<li>Rare Bundles</li>
+<li>Heroic Rank</li>
+<li>Elite Pass</li>
+
+</ul>
+
+<button>BUY NOW</button>
+
+</div>
+
+<div class="card">
+
+<img src="images/account2.jpg" alt="Account 2">
+
+<h3>Premium FF ID #2</h3>
+
+<p class="price">₹20,000</p>
+
+<ul>
+
+<li>Level 80</li>
+<li>OG Collection</li>
+<li>Rare Emotes</li>
+<li>Premium Skins</li>
+
+</ul>
+
+<button>BUY NOW</button>
+
+</div>
+
+<div class="card">
+
+<img src="images/account3.jpg" alt="Account 3">
+
+<h3>Premium FF ID #3</h3>
+
+<p class="price">₹60,000</p>
+
+<ul>
+
+<li>Level 95</li>
+<li>Ultra Rare</li>
+<li>Heroic Badge</li>
+<li>Exclusive Items</li>
+
+</ul>
+
+<button>BUY NOW</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>JOY FF ID DELAR</h3>
+
+<p>Demo Website for Client Preview</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
